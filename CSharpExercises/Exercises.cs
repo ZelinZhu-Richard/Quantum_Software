@@ -19,8 +19,7 @@ namespace CSharpExercises
         // Works for n >= 0.
         public int[] Exercise1(int n)
         {
-            // TODO
-            throw new Exception("Not implemented.");
+            return new int[n];
         }
 
         // Returns an array containing the first n natural numbers.
@@ -29,8 +28,14 @@ namespace CSharpExercises
         // Works for n >= 0.
         public int[] Exercise2(int n)
         {
-            // TODO
-            throw new Exception("Not implemented.");
+            int[] result = new int[n];
+
+            for (int i = 0; i < n; i++)
+            {
+                result[i] = i + 1;
+            }
+
+            return result;
         }
 
         // Returns a 2D string array with n rows and m columns.
@@ -39,46 +44,83 @@ namespace CSharpExercises
         // Works for n, m >= 0.
         public string[,] Exercise3(int n, int m)
         {
-            // TODO
-            throw new Exception("Not implemented.");
+            string[,] result = new string[n, m];
+
+            for (int row = 0; row < n; row++)
+            {
+                for (int col = 0; col < m; col++)
+                {
+                    result[row, col] = ((char)('A' + col)).ToString() + (row + 1);
+                }
+            }
+
+            return result;
         }
 
         // Returns the arithmetic mean of array.
         // Returns 0 if array is empty.
         public double Exercise4(int[] array)
         {
-            // TODO
-            throw new Exception("Not implemented.");
+            if (array.Length == 0)
+            {
+                return 0;
+            }
+
+            int sum = 0;
+
+            for (int i = 0; i < array.Length; i++)
+            {
+                sum += array[i];
+            }
+
+            return (double)sum / array.Length;
         }
 
         // Returns n factorial (n!).
         // Works for n >= 0.
         public int Exercise5(int n)
         {
-            // TODO
-            throw new Exception("Not implemented.");
+            int result = 1;
+
+            for (int i = 2; i <= n; i++)
+            {
+                result *= i;
+            }
+
+            return result;
         }
 
         // Adds a and b, and stores the sum in b without modifying a.
         public void Exercise6(ref int a, ref int b)
         {
-            // TODO
-            throw new Exception("Not implemented.");
+            b = a + b;
         }
 
         // Returns array in reverse order without modifying the original.
         public int[] Exercise7(int[] array)
         {
-            // TODO
-            throw new Exception("Not implemented.");
+            int[] result = new int[array.Length];
+
+            for (int i = 0; i < array.Length; i++)
+            {
+                result[i] = array[array.Length - 1 - i];
+            }
+
+            return result;
         }
 
         // Removes every odd-indexed element from array.
         // E.g., [ 0, 1, 2, 3, 4 ] becomes [ 0, 2, 4 ].
         public void Exercise8(ref int[] array)
         {
-            // TODO
-            throw new Exception("Not implemented.");
+            int[] result = new int[(array.Length + 1) / 2];
+
+            for (int i = 0; i < result.Length; i++)
+            {
+                result[i] = array[i * 2];
+            }
+
+            array = result;
         }
     }
 }
