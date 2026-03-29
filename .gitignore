@@ -1,0 +1,23 @@
+# Build output
+bin/
+obj/
+out/
+artifacts/
+
+# Test output
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+# IDE and editor files
+.vs/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# OS files
+.DS_Store
